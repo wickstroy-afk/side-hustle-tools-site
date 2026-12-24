@@ -11,3 +11,5 @@ h2{color:#14324f;margin-top:40px}.card{background:#fff;border:1px solid #e3e8ee;
 .accent{border:2px solid #1f4e79}.note{color:#555;font-size:14px}footer{padding:40px 20px;color:#777;font-size:14px}
 .guide .pages{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.guide img{display:block;width:100%;height:auto;border:1px solid #e3e8ee}
 @media(max-width:560px){header{flex-wrap:wrap;gap:8px}nav{display:flex;flex-wrap:wrap;gap:4px 16px}nav a{margin-left:0}}
+.grid.two{grid-template-columns:repeat(auto-fill,minmax(320px,1fr));margin-bottom:16px}.grid.two img{display:block;width:100%;height:auto;border:1px solid #e3e8ee;border-radius:6px}
+@media(max-width:380px){.grid.two{grid-template-columns:1fr}}
